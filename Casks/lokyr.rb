@@ -1,6 +1,6 @@
 cask "lokyr" do
-  version "1.10.0"
-  sha256 "fb47881d0528a356c20e4bbfd5397dc1c4b13381ba3eaf648ecafcb416d478fb"
+  version "1.10.1"
+  sha256 "21f35bc87eab2a30d85972fe417e6587efa2f9f623d92215bbd4363826641f56"
 
   url "https://github.com/sephiroth74/lokyr/releases/download/v#{version}/Lokyr-#{version}.dmg"
   name "Lokyr"
